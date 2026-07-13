@@ -5,9 +5,15 @@ Welcome to my submission for the Flutter Developer Assignment! This project is a
 ## 📱 Screenshots & Downloads
 
 - **[Download APK](quick_share_app.apk)**
-- **[View Screenshot](screenshots/app_screenshot.png)**
 
-<img src="screenshots/app_screenshot.png" width="300" alt="App Screenshot"/>
+<p align="center">
+  <img src="screenshots/screenshot1.png" width="200" alt="Screenshot 1"/>
+  <img src="screenshots/screenshot2.png" width="200" alt="Screenshot 2"/>
+  <img src="screenshots/screenshot3.png" width="200" alt="Screenshot 3"/>
+  <img src="screenshots/screenshot4.png" width="200" alt="Screenshot 4"/>
+  <img src="screenshots/screenshot5.png" width="200" alt="Screenshot 5"/>
+  <img src="screenshots/screenshot6.png" width="200" alt="Screenshot 6"/>
+</p>
 
 ## 🚀 How to Run the Project
 This project relies on standard Flutter dependencies.
