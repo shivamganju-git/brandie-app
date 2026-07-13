@@ -7,7 +7,6 @@ Welcome to my submission for the Flutter Developer Assignment! This project is a
 - **[Download APK](quick_share_app.apk)**
 
 <p align="center">
-  <img src="screenshots/screenshot1.png" width="200" alt="Screenshot 1"/>
   <img src="screenshots/screenshot2.png" width="200" alt="Screenshot 2"/>
   <img src="screenshots/screenshot3.png" width="200" alt="Screenshot 3"/>
   <img src="screenshots/screenshot4.png" width="200" alt="Screenshot 4"/>
