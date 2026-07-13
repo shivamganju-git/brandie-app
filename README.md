@@ -2,8 +2,14 @@
 
 Welcome to my submission for the Flutter Developer Assignment! This project is a pixel-perfect, highly interactive Flutter implementation of the provided Figma single-page UI wireframe.
 
-## 🚀 How to Run the Project
+## 📱 Screenshots & Downloads
 
+- **[Download APK](quick_share_app.apk)**
+- **[View Screenshot](screenshots/app_screenshot.png)**
+
+<img src="screenshots/app_screenshot.png" width="300" alt="App Screenshot"/>
+
+## 🚀 How to Run the Project
 This project relies on standard Flutter dependencies.
 
 1. Clone the repository
@@ -33,29 +39,34 @@ lib/
 └── main.dart               # App entry point
 ```
 
-## ✨ Bonus Features & UX Improvements
+## 🎨 Challenging Design Choices & UX Alternatives
 
-The assignment brief encouraged adding "extra touches that improve UX or demonstrate creativity." I went above and beyond to make the application feel like a premium, production-ready app:
+As mentioned in the instructions (*"You can challenge design choices by motivating your alternative..."*), I took the liberty to challenge a few static elements from the Figma design that I believed could be significantly improved for a modern social media UX. Here are my alternative implementations and the motivation behind them:
 
-1. **Instagram "Double-Tap to Like" Heart Animation**
-   - **How to test:** Double-tap anywhere on the main background image/video.
-   - **What happens:** A massive white heart smoothly scales up, fades in, and fades out, replicating a familiar and satisfying micro-interaction.
+1. **Challenging the Static "Assistant" Icon**
+   - **Original Design:** The Figma provided a static, non-interactive "Your Assistant" logo in the top app bar. 
+   - **My Alternative:** I challenged this by turning the logo into an interactive portal. Tapping the "Your Assistant" icon navigates to a fully realized **AI Assistant Chatbot Screen**. 
+   - **Motivation:** A static icon for an AI assistant is a missed opportunity for user engagement. By adding an interactive chat interface (complete with typing indicators, a custom Dark Mode toggle, and simulated AI delays), it demonstrates how the feature would actually function and drastically improves the premium feel of the app.
 
-2. **Hero Animation Image Viewer**
-   - **How to test:** Tap the small Giordani Gold Lipstick product card sitting above the caption.
-   - **What happens:** The image fluidly detaches from the UI and expands into a gorgeous full-screen gallery view using Flutter's `Hero` widget. In full-screen, you can pinch-to-zoom and pan.
+2. **Challenging Static "Like" Buttons**
+   - **Original Design:** The design assumes users will tap a small icon to interact with the feed.
+   - **My Alternative:** I implemented an Instagram-style **"Double-Tap to Like" Heart Animation** directly on the main media feed.
+   - **Motivation:** Modern users are conditioned by TikTok and Instagram to double-tap media to like it. By adding this familiar, satisfying micro-interaction (a massive scaling white heart), it reduces friction and increases user engagement compared to hunting for a small button.
 
-3. **"Your Assistant" AI Chatbot Screen**
-   - **How to test:** Tap the "Your Assistant" logo in the top-left navigation bar.
-   - **What happens:** Smoothly navigates to a fully realized mockup of an AI Assistant Chatbot, complete with simulated typing delays, chat bubbles, and a dedicated **Dark Mode Toggle** just for the chat experience!
+3. **Challenging the Small Product Card**
+   - **Original Design:** The Giordani Gold Lipstick product card is quite small and sits above the caption.
+   - **My Alternative:** I implemented a **Hero Animation Image Viewer**. 
+   - **Motivation:** Users often want to see product details clearly before buying. Tapping the small product image now fluidly detaches it from the UI and expands it into a gorgeous full-screen gallery view where they can pinch-to-zoom and pan around the high-resolution image.
+
+
 
 4. **"Copy Caption" Snackbar Interaction**
    - **How to test:** Long-press the caption text at the bottom of the screen.
-   - **What happens:** A lightweight haptic vibration triggers, the text is copied to the clipboard, and a slick, customized Snackbar drops in to notify the user.
+   - **Motivation:** Content creators often need to copy captions. Added a haptic vibration and customized Snackbar for immediate feedback.
 
 5. **Fluid PageView & Splash Screen**
    - Added a beautiful Oriflame splash screen on app launch.
-   - The main feed uses a vertical `PageView.builder` to simulate a real TikTok/Reels scrolling experience (just swipe up/down to seamlessly transition between dummy feed items).
+   - The main feed uses a vertical `PageView.builder` to simulate a real TikTok/Reels scrolling experience rather than a static single image.
 
 ## 🧠 Assumptions & Decisions
 
